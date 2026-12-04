@@ -25,9 +25,3 @@ Install the APK, allow notifications (for playback controls), and press play.
 - Self-contained HTML/CSS/JS player UI bundled in app assets
 - [Audius public API](https://docs.audius.org) — free, legal, decentralized music streaming
 - Built and signed without Android Studio (aapt2 + ecj + d8 + apksigner)
-
-## Screenshots
-
-| Home | Player | Library |
-|---|---|---|
-| ![Home](home.png) | ![Player](player.png) | ![Library](library.png) |

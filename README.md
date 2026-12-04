@@ -4,11 +4,19 @@ Free music streaming app for Android. Spotify-style experience with Arabic + Eng
 
 ## Download
 
-**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.0, ~22 MB)
+**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.1, ~14 MB)
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
-## What's new in v4.0
+## What's new in v4.1
+
+- **All-Arabic experience**: Arabic is now the default language, and everything on Home is Arabic content. No foreign trending charts or genres.
+- **New premium look**: warm midnight + gold design, Cairo Arabic typography, floating glass navigation.
+- **Arabic starter pack**: 3 old Arabic songs (CC-BY, Internet Archive) bundled for instant offline play, replacing the foreign demo tracks.
+- **Artwork everywhere**: broken or missing covers now show elegant generated art instead of blank boxes.
+- **Arabic-only search**: results are filtered to Arabic artists and songs, plus official 30s previews for famous names.
+
+## From v4.0
 
 - **Welcome screen**: one-time splash in Arabic + English, then straight into the music.
 - **Top Arab artists**: Amr Diab, Nancy Ajram, Tamer Hosny and 17 more, with real photos, bios, full discography (albums + top tracks) from TheAudioDB and Apple.

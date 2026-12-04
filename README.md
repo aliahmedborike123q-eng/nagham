@@ -4,11 +4,21 @@ Free music streaming app for Android. Spotify-style experience with Arabic + Eng
 
 ## Download
 
-**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.1, ~14 MB)
+**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.3, ~23 MB)
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
-## What's new in v4.1
+## What's new in v4.3
+
+- **Artwork everywhere**: broken covers retry other sizes, then fall back to elegant generated monogram art. Archive items use generated art instead of waveform images.
+
+## From v4.2
+
+- **Full-length legal Arabic first**: Home now leads with full free Arabic tracks (Audius Arabic indie) and two Internet Archive sections (open Arabic music + nasheeds, hundreds of full tracks). Famous artists are clearly labeled "30s previews".
+- **Bigger Arabic starter pack**: 7 full Arabic tracks bundled for offline play (heritage songs + oud, all CC-BY / CC-BY-NC / public domain from Internet Archive).
+- **Arabic-only search**: full Audius tracks + full Archive albums + labeled 30s previews.
+
+## From v4.1
 
 - **All-Arabic experience**: Arabic is now the default language, and everything on Home is Arabic content. No foreign trending charts or genres.
 - **New premium look**: warm midnight + gold design, Cairo Arabic typography, floating glass navigation.

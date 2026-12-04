@@ -1,31 +1,42 @@
-# Nagham (نغم) — Free Music Streaming for Android
+# Nagham (نغم)
 
-A Spotify-style music app that streams millions of free, legal tracks from the
-[Audius](https://audius.co) open music catalog. No account, no subscription, no ads.
+Free music streaming app for Android, powered by the Audius open catalog. Spotify-style experience with Arabic + English UI.
 
 ## Download
 
-**[nagham-1.1.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (~34 KB, Android 8.0+)
+**[Download nagham-2.0.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v2.0, ~22 MB)
 
-Install the APK, allow notifications (for playback controls), and press play.
+Install: allow "install from unknown sources" on your Android phone, open the APK, done.
+
+## What's new in v2.0
+
+- **Offline downloads**: download any song for offline play, or a whole playlist/album in one tap. Downloads use the original audio file when the artist allows it.
+- **Built-in starter pack**: 4 tracks bundled inside the app, playable instantly with no internet.
+- **Artist pages**: artist photo, follower count, top tracks, and albums grouped like Spotify.
+- **Album pages**: one page per album with cover art, play-all and download-all.
+- **Highest quality**: full-res artwork (up to 1000x1000) and the best available audio streams.
+- New premium look: blurred player background, hero card, smoother layout.
 
 ## Features
 
-- **Trending** charts and hot playlists, plus 18 genre channels (Lo-Fi, House, Techno, Hip-Hop/Rap, …)
-- **Search** millions of songs, playlists and artists
-- **Library**: favorites, custom playlists, recently played — saved on the device
-- **Full player**: queue, shuffle, repeat (all/one), seek, add-to-playlist
-- **Background playback** with lock-screen notification controls (play/pause/next/prev)
-- **Arabic + English UI** with full RTL support
-- Tiny footprint: the app is a ~34 KB native shell; music streams directly from Audius
-
-## Tech
-
-- Native Android WebView shell + foreground media service, signed APK built without Android Studio
-- Music catalog and streams: [Audius API](https://docs.audius.co) (free, legal, no key)
+- Trending charts and genre browsing (Audius open catalog, free + legal)
+- Search songs, artists and playlists
+- Favorites, custom playlists, recently played
+- Background playback with lock-screen media controls
+- Arabic (العربية) and English interface
 
 ## Screenshots
 
-| Home | Player | Library |
-|---|---|---|
-| ![Home](2-home.png) | ![Player](3-player.png) | ![Library](4-library.png) |
+<p float="left">
+  <img src="screenshots/2-home.png" width="220">
+  <img src="screenshots/3-player.png" width="220">
+  <img src="screenshots/4-library.png" width="220">
+</p>
+<p float="left">
+  <img src="screenshots/5-artist.png" width="220">
+  <img src="screenshots/6-album.png" width="220">
+</p>
+
+## Tech
+
+Native Android (Java, WebView shell) + Audius API. No accounts, no ads, no tracking. Built with free tools only.

@@ -4,11 +4,17 @@ Free music streaming app for Android. Spotify-style experience with Arabic + Eng
 
 ## Download
 
-**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.3, ~23 MB)
+**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.4 light, ~23 MB, 7 built-in tracks)
+
+**[Download the full version with 53 built-in songs (~198 MB)](https://github.com/aliahmedborike123q-eng/nagham/releases/download/v4.4/Nagham-full-with-songs.apk)**: share this APK and the songs are already inside, no internet needed. Releases page: https://github.com/aliahmedborike123q-eng/nagham/releases/tag/v4.4
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
-## What's new in v4.3
+## What's new in v4.4
+- Songs bundled inside the APK (full build: 53 tracks, all free-licensed: Creative Commons or public domain, from the Internet Archive and its Jamendo mirror, included unchanged).
+- New "Built-in songs" row on home and a Credits & licenses screen listing artist, license and source for every bundled song.
+
+## Earlier: v4.3
 
 - **Artwork everywhere**: broken covers retry other sizes, then fall back to elegant generated monogram art. Archive items use generated art instead of waveform images.
 

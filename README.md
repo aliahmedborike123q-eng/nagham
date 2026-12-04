@@ -5,7 +5,7 @@ A Spotify-style music app that streams millions of free, legal tracks from the
 
 ## Download
 
-**[nagham-1.0.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (~33 KB, Android 8.0+)
+**[nagham-1.1.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (~34 KB, Android 8.0+)
 
 Install the APK, allow notifications (for playback controls), and press play.
 
@@ -17,11 +17,15 @@ Install the APK, allow notifications (for playback controls), and press play.
 - **Full player**: queue, shuffle, repeat (all/one), seek, add-to-playlist
 - **Background playback** with lock-screen notification controls (play/pause/next/prev)
 - **Arabic + English UI** with full RTL support
-- Tiny footprint: the app is a ~33 KB native shell; music streams directly from Audius
+- Tiny footprint: the app is a ~34 KB native shell; music streams directly from Audius
 
 ## Tech
 
-- Native Android WebView shell (Java, no dependencies) + foreground media-playback service
-- Self-contained HTML/CSS/JS player UI bundled in app assets
-- [Audius public API](https://docs.audius.org) — free, legal, decentralized music streaming
-- Built and signed without Android Studio (aapt2 + ecj + d8 + apksigner)
+- Native Android WebView shell + foreground media service, signed APK built without Android Studio
+- Music catalog and streams: [Audius API](https://docs.audius.co) (free, legal, no key)
+
+## Screenshots
+
+| Home | Player | Library |
+|---|---|---|
+| ![Home](2-home.png) | ![Player](3-player.png) | ![Library](4-library.png) |

@@ -1,31 +1,35 @@
 # Nagham (نغم)
 
-Free music streaming app for Android, powered by the Audius open catalog. Spotify-style experience with Arabic + English UI.
+Free music streaming app for Android. Spotify-style experience with Arabic + English UI, built only on free and legal music sources.
 
 ## Download
 
-**[Download nagham-3.0.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v2.0, ~22 MB)
+**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.0, ~22 MB)
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
-## What's new in v2.0
+## What's new in v4.0
 
-- **Offline downloads**: download any song for offline play, or a whole playlist/album in one tap. Downloads use the original audio file when the artist allows it.
-- **Built-in starter pack**: 4 tracks bundled inside the app, playable instantly with no internet.
-- **My files**: add your own music from your phone (Library > My files > +) and play it alongside everything else.
-- **Wider Arabic catalog**: the Arabic section now searches multiple Arabic terms (arabic, عربي, dabke, khaleeji) for the best free + legal Arabic music available.
-- **Artist pages**: artist photo, follower count, top tracks, and albums grouped like Spotify.
-- **Album pages**: one page per album with cover art, play-all and download-all.
-- **Highest quality**: full-res artwork (up to 1000x1000) and the best available audio streams.
-- New premium look: blurred player background, hero card, smoother layout.
+- **Welcome screen**: one-time splash in Arabic + English, then straight into the music.
+- **Top Arab artists**: Amr Diab, Nancy Ajram, Tamer Hosny and 17 more, with real photos, bios, full discography (albums + top tracks) from TheAudioDB and Apple.
+- **30-second previews in-app**: famous artists' songs play as official 30s previews (Apple/iTunes). Full songs stay with their legal owners, so the app links out instead of copying them.
+- **Open Arabic archive**: full-length free + legal Arabic audio from the Internet Archive open collection (thousands of recordings), playable in-app with legal download buttons.
+- **My files**: add your own music from your phone (Library > My files > +) and it appears next to everything else.
+- Premium polish: blurred player background, smoother screens, faster loading with cached artwork.
 
 ## Features
 
 - Trending charts and genre browsing (Audius open catalog, free + legal)
+- Arabic section: Audius Arabic indie + Internet Archive open Arabic recordings
 - Search songs, artists and playlists
 - Favorites, custom playlists, recently played
+- Offline downloads for tracks the artist licenses for download
 - Background playback with lock-screen media controls
 - Arabic (العربية) and English interface
+
+## What's legal here
+
+Every playable full track comes from an open, free license (Audius, Internet Archive open audio) or from your own files. Famous commercial artists appear with photos, discographies and official 30s previews only. Nothing copyrighted is bundled, ripped or downloaded.
 
 ## Screenshots
 
@@ -41,4 +45,4 @@ Install: allow "install from unknown sources" on your Android phone, open the AP
 
 ## Tech
 
-Native Android (Java, WebView shell) + Audius API. No accounts, no ads, no tracking. Built with free tools only.
+Native Android (Java, WebView shell) + Audius, TheAudioDB, Apple iTunes and Internet Archive open APIs. No accounts, no ads, no tracking. Built with free tools only.

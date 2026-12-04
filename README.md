@@ -4,13 +4,17 @@ Free music streaming app for Android. Spotify-style experience with Arabic + Eng
 
 ## Download
 
-**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.5 light, ~23 MB, 7 built-in tracks)
+**[Download nagham.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v4.6 light, ~23 MB, 7 built-in tracks)
 
-**[Download the full version with 45 built-in songs (~196 MB)](https://github.com/aliahmedborike123q-eng/nagham/releases/download/v4.5/Nagham-full-with-songs.apk)**: share this APK and the songs are already inside, no internet needed. Releases page: https://github.com/aliahmedborike123q-eng/nagham/releases/tag/v4.5
+**[Download the full version with 48 built-in songs (~172 MB)](https://github.com/aliahmedborike123q-eng/nagham/releases/download/v4.6/Nagham-full-with-songs.apk)**: share this APK and the songs are already inside, no internet needed. Releases page: https://github.com/aliahmedborike123q-eng/nagham/releases/tag/v4.6
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
-## What's new in v4.5
+## What's new in v4.6
+- Added 4 Scott Buckley tracks (scottbuckley.com.au, CC BY 4.0). Kevin MacLeod and Scott Buckley files re-encoded to MP3 128 kbps to keep the app under 200 MB.
+- Also reviewed and skipped: Purple Planet (no standalone redistribution), Imuno/SourceAudio (account-gated, no redistribution grant), SoundClick (no open license shown).
+
+## Earlier: v4.5
 - Added Arabic/Middle-Eastern-flavored tracks from Kevin MacLeod (incompetech.com, CC BY 4.0) and Eric Matyas (soundimage.org). Credits screen lists every song with license and source.
 - Sites reviewed and skipped because their terms forbid redistribution inside an app: Bensound, StreamBeats, NCS, Uppbeat, No Copyright Music, ProductionCrate.
 

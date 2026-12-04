@@ -4,7 +4,7 @@ Free music streaming app for Android, powered by the Audius open catalog. Spotif
 
 ## Download
 
-**[Download nagham-2.0.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v2.0, ~22 MB)
+**[Download nagham-3.0.apk](https://drive.google.com/file/d/1AFLBrVIDF75eNQ60H5Nj8mbRsSCfKvBO/view?usp=sharing)** (v2.0, ~22 MB)
 
 Install: allow "install from unknown sources" on your Android phone, open the APK, done.
 
@@ -12,6 +12,8 @@ Install: allow "install from unknown sources" on your Android phone, open the AP
 
 - **Offline downloads**: download any song for offline play, or a whole playlist/album in one tap. Downloads use the original audio file when the artist allows it.
 - **Built-in starter pack**: 4 tracks bundled inside the app, playable instantly with no internet.
+- **My files**: add your own music from your phone (Library > My files > +) and play it alongside everything else.
+- **Wider Arabic catalog**: the Arabic section now searches multiple Arabic terms (arabic, عربي, dabke, khaleeji) for the best free + legal Arabic music available.
 - **Artist pages**: artist photo, follower count, top tracks, and albums grouped like Spotify.
 - **Album pages**: one page per album with cover art, play-all and download-all.
 - **Highest quality**: full-res artwork (up to 1000x1000) and the best available audio streams.

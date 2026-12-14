@@ -1,5 +1,10 @@
 # Nagham (نغم)
 
+تطبيق أندرويد للموسيقى بواجهة عربية وإنجليزية. حمّل النسخة الخفيفة أو الكاملة من إصدارات GitHub:
+
+- [نسخة خفيفة APK](https://github.com/aliahmedborike123q-eng/nagham/releases/download/v4.6/Nagham-light-23MB.apk)
+- [نسخة كاملة APK](https://github.com/aliahmedborike123q-eng/nagham/releases/download/v4.6/Nagham-full-with-songs.apk)
+
 Free music streaming app for Android. Spotify-style experience with Arabic + English UI, built only on free and legal music sources.
 
 ## Download
